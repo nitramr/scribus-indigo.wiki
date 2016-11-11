@@ -1,5 +1,3 @@
-# Roadmap
-
 Here you can find list of components or features which will come into the Indigo branch. Furthermore you can check the development status.
 
 ### Version 1.5.3 **(wip)**
