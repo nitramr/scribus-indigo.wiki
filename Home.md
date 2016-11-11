@@ -6,3 +6,6 @@ The initial idea was born in early 2015 in Scribus forums where some Scribus use
 
 ## Goal
 Goal of this project is to improve the usablity of Scribus for beginners and professionals. It is not the goal to bring new features to Scribus which are not related to UI.
+
+## Roadmap
+The [roadmap](https://github.com/nitramr/scribus-indigo/wiki/Roadmap#roadmap) contains an overview about upcoming and finished features.
