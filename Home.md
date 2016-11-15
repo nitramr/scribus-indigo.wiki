@@ -8,7 +8,7 @@ Goal of this project is to improve the usablity of Scribus for beginners and pro
 ## Download
 Here you can get the latest version as AppImage file.
 
-[Scribus Indigo 1.5.3](https://transfer.sh/ynmys/scribus-git75138e7-glibc2.14-x86-64.appimage)
+[Scribus Indigo 1.5.3](https://transfer.sh/5tjbi/scribus-git4b9541e-glibc2.14-x86-64.appimage) (15. Nov 2016)
 
 ## Roadmap
 Here you can find list of components or features which will come into the Indigo branch. Furthermore you can check the development status.
@@ -20,10 +20,12 @@ Here you can find list of components or features which will come into the Indigo
   * new dockable panels **(done)**
   * drag and drop sorting for panels **(done)**
   * auto scroll to active panel **(done)**
+  * call panel by shortcut (no toggle, show only)
 * theme support  **(done)**
   * support of single theme files **(done)**
   * bright icon set **(done)**
   * theme files **(wip)**
+  * add missing icons
 
 ### Version 1.5.4
 * splitting property panel into "frame" and "content" panels
