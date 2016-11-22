@@ -25,7 +25,7 @@ Here you can find list of components or features which will come into the Indigo
   * support of single theme files **(done)**
   * bright icon set **(done)**
   * theme files **(wip)**
-  * add missing icons
+  * add missing icons **(done)**
 
 ### Version 1.5.4
 * splitting property panel into "frame" and "content" panels
