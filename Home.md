@@ -13,20 +13,23 @@ Here you can get the latest version as AppImage file.
 ## Roadmap
 Here you can find list of components or features which will come into the Indigo branch. Furthermore you can check the development status.
 
-### Version 1.5.3 **(wip)**
+### Version 1.5.4 I**(wip)**
 * full integration of [IndigoDock](https://github.com/nitramr/indigoDock) **(done)**
   * new dockable container which hold single panels **(done)**
   * multi dock container support for custom workspaces **(done)**
   * new dockable panels **(done)**
   * drag and drop sorting for panels **(done)**
   * auto scroll to active panel **(done)**
-  * call panel by shortcut (no toggle, show only)
 * theme support  **(done)**
   * support of single theme files **(done)**
   * bright icon set **(done)**
-  * theme files **(wip)**
+  * theme files **(done)**
   * add missing icons **(done)**
 
-### Version 1.5.4
-* splitting property panel into "frame" and "content" panels
-* panel layout improvments
+### Version 1.5.4 II **(wip)**
+* splitting property panel into "frame" and "content" panels **(wip)**
+* panel layout improvments **(wip)**
+* call panel by shortcut (no toggle, show only)
+* HiDPI icon support **(wip)**
+
+Bug fixes for theme files or IndigoDock are not listed here.
