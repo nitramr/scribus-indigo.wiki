@@ -8,12 +8,12 @@ Goal of this project is to improve the usablity of Scribus for beginners and pro
 ## Download
 Here you can get the latest version as AppImage file.
 
-[Scribus Indigo 1.5.3](https://transfer.sh/Fbg3r/scribus-git507a064-glibc2.14-x86-64.appimage) (29. Dec 2016)
+[Scribus Indigo 1.5.3svn](https://transfer.sh/Fbg3r/scribus-git507a064-glibc2.14-x86-64.appimage) (29. Dec 2016)
 
 ## Roadmap
 Here you can find list of components or features which will come into the Indigo branch. Furthermore you can check the development status.
 
-### Version 1.5.4 I**(wip)**
+### Version 1.5.4 I **(wip)**
 * full integration of [IndigoDock](https://github.com/nitramr/indigoDock) **(done)**
   * new dockable container which hold single panels **(done)**
   * multi dock container support for custom workspaces **(done)**
