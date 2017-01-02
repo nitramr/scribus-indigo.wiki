@@ -34,4 +34,7 @@ Here you can find list of components or features which will come into the Indigo
 * call panel by shortcut (no toggle, show only)
 * HiDPI icon support **(wip)**
 
+### Later Versions
+* workspace presets support
+
 Bug fixes for theme files or IndigoDock are not listed here.
