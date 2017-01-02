@@ -28,7 +28,9 @@ Here you can find list of components or features which will come into the Indigo
 
 ### Version 1.5.4 II **(wip)**
 * splitting property panel into "frame" and "content" panels **(wip)**
-* panel layout improvments **(wip)**
+* panel layout improvements **(wip)**
+  * improve color management UI (color pickining, color creation, color editing)
+  * text panel feature grouping into paragraph and characters
 * call panel by shortcut (no toggle, show only)
 * HiDPI icon support **(wip)**
 
