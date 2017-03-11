@@ -1,3 +1,37 @@
+**A FILL**
+* is a visual decoration that can be applied to an object;
+* covers the entire AREA of an object;
+* may or may not be named.
+
+**A SOLID FILL**
+* is a FILL that uses a single COLOUR.
+
+**A GRADIENT FILL**
+* is a FILL that uses a GRADIENT. 
+
+**A PATTERN FILL**
+* is a FILL that uses a PATTERN.
+
+**A LINE**
+* is a set of POINTs;
+* has a starting POINT;
+* has an ending POINT;
+* may or may not be a closed construction.
+
+**A STROKE (replacement for Line Style?)**
+* is a visual decoration that can be applied to an object;
+* is used to describe how a LINE looks (this needs to be defined much better);
+* may or may not be named.
+
+**A SOLID STROKE**
+* is a STROKE that uses a single COLOUR.
+
+**A GRADIENT STROKE**
+* is a STROKE that uses a GRADIENT.
+
+**A PATTERN STROKE**
+* is a STROKE that uses a PATTERN (these were in 1.5.0, no idea if they're still in there).
+
 **Global Colour Sets**
 * are a set of named Global Colours;
 * are self-contained files;
