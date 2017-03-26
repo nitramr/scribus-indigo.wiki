@@ -8,7 +8,7 @@ Goal of this project is to improve the usablity of Scribus for beginners and pro
 ## Download
 Here you can get the latest version as AppImage file.
 
-[Scribus Indigo 1.5.3svn](https://transfer.sh/A3JQr/scribus-git6ec7c4d-glibc2.14-x86-64.appimage) (03. Mar 2017)
+[Scribus Indigo 1.5.3svn](https://mega.nz/#!TAlF0JYL!XK-vrGi84JaNTfD0eF0GNb1cSi-E3O1vEjrSWOgur3c) (24. Mar 2017)
 
 ## Roadmap
 Here you can find list of components or features which will come into the Indigo branch. Furthermore you can check the development status.
