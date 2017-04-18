@@ -13,6 +13,8 @@ Here you can get the latest version as AppImage file.
 ## Roadmap
 Here you can find list of components or features which will come into the Indigo branch. Furthermore you can check the development status.
 
+Visuals: https://docs.google.com/presentation/d/1JRs-9VUaZGjG3Dvyci2DCpwIpYQLR8IZv485hjujdEk/edit
+
 ### Version 1.5.4 I **(done)**
 * full integration of [IndigoDock](https://github.com/nitramr/indigoDock) **(done)**
   * new dockable container which hold single panels **(done)**
